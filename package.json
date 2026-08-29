@@ -1,0 +1,17 @@
+{
+  "name": "blogging-platform",
+  "version": "1.0.0",
+  "description": "blogging platform for blogging",
+  "license": "ISC",
+  "author": "Dexter",
+  "type": "commonjs",
+  "main": "file_1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.4"
+  }
+}
